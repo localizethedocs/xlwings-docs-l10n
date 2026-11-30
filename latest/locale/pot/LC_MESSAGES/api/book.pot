@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-11-30 20:37+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,47 +33,47 @@ msgid ""
 "use `xw.books` and to refer to a specific app, use:"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:20
 msgid "xw.Book"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:20
 msgid "xw.books"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:20
 msgid "New book"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:20
 msgid "`xw.Book()`"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:22
 msgid "`xw.books.add()`"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:22
 msgid "Unsaved book"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:22
 msgid "`xw.Book('Book1')`"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:23
 msgid "`xw.books['Book1']`"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:23
 msgid "Book by (full)name"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:23
 msgid "`xw.Book(r'C:/path/to/file.xlsx')`"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:28
+#: ../../../../xlwings/main.py:docstring of xlwings.main.Book:24
 msgid "`xw.books.open(r'C:/path/to/file.xlsx')`"
 msgstr ""
 
@@ -184,11 +184,11 @@ msgid ""
 "used."
 msgstr ""
 
-#: ../../../api/book.md:4
+#: ../../../api/book.md:3
 msgid ""
-"In xlwings Lite, this is the remote backend's internal workbook data "
-"dictionary. It does not expose the Office.js API; use the public xlwings "
-"methods and properties for workbook operations."
+"In xlwings Lite, this is the Office.js `Workbook` of the open {meth}"
+"`Book.officejs <xlwings.Book.officejs>` session. Outside of a session, it "
+"raises an `XlwingsError`."
 msgstr ""
 
 #: ../../../api/book.md:1
@@ -271,8 +271,9 @@ msgid ""
 msgstr ""
 
 #: ../../../../xlwings/main.py:docstring of xlwings.main.Book.flush:16
-#: xlwings.main.Book.macro:10 xlwings.main.Book.render_template:16
-#: xlwings.main.Book.set_mock_caller:9 xlwings.main.Book.to_pdf:33
+#: xlwings.main.Book.macro:10 xlwings.main.Book.officejs:16
+#: xlwings.main.Book.render_template:16 xlwings.main.Book.set_mock_caller:9
+#: xlwings.main.Book.to_pdf:33
 msgid "Examples"
 msgstr ""
 
@@ -281,6 +282,7 @@ msgid "Inside an asynchronous script with a supplied `book` parameter:"
 msgstr ""
 
 #: ../../../api/book.md:3 ../../../api/book.md:10 ../../../api/book.md:11
+#: ../../../api/book.md:16
 msgid "Requires xlwings Lite."
 msgstr ""
 
@@ -348,6 +350,55 @@ msgstr ""
 msgid ""
 "Notes in this workbook. xlwings Lite includes the worksheets loaded for this "
 "script."
+msgstr ""
+
+#: ../../../api/book.md:1
+msgid ""
+"Opens an Office.js session to use the Office.js Excel API directly, for "
+"features that xlwings doesn't cover."
+msgstr ""
+
+#: ../../../api/book.md:3
+msgid ""
+"Use it as an asynchronous context manager in an `async def` script. The "
+"session (`ctx` in the example) has `await ctx.sync()` and forwards Office.js "
+"members to the `RequestContext`, e.g. `ctx.workbook` (the Office.js "
+"`Workbook`) or `ctx.application`; `ctx.context` is the `RequestContext` "
+"itself. Inside the block, {attr}`Book.api <xlwings.Book.api>`, {attr}"
+"`Sheet.api <xlwings.Sheet.api>` and {attr}`Range.api <xlwings.Range.api>` "
+"return the Office.js object of an xlwings object."
+msgstr ""
+
+#: ../../../api/book.md:5
+msgid ""
+"Property changes and method calls on Office.js objects are recorded in "
+"Python and only run in Excel when you call `await ctx.sync()`. To read a "
+"property, request it with `load()` and sync first. After a sync, a "
+"collection gives you its loaded items as `items`, and a method that returns "
+"a value, such as `getCount()`, gives it as `value`. Pass arguments by "
+"position, and option objects as dictionaries."
+msgstr ""
+
+#: ../../../api/book.md:7
+msgid ""
+"Pending xlwings actions are flushed when the session starts. While the "
+"session is open, xlwings itself can't read from or write to Excel: do this "
+"before or after the block, or through Office.js inside it. When the block "
+"ends, unsynced Office.js work is synced, and xlwings reloads the workbook if "
+"the session wrote anything. Until then, cell values that xlwings loaded "
+"before, e.g. for `.value`, don't show the Office.js changes. If the block "
+"raises an exception or a sync fails, unsynced work is discarded. Everything "
+"that was synced before stays applied, and a failed sync may have applied "
+"part of its changes. A session can't sync again after a failed sync, and "
+"only one session can be open at a time. Errors that Excel reports, and "
+"recorded code that can't run, raise `xw.OfficeJsError` with the Office.js "
+"error `code`."
+msgstr ""
+
+#: ../../../api/book.md:9
+msgid ""
+"For a guide, see [Office.js API](https://lite.xlwings.org/officejs) in the "
+"xlwings Lite docs."
 msgstr ""
 
 #: ../../../api/book.md:1
