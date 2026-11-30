@@ -1,0 +1,111 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Zoomer Analytics LLC
+# This file is distributed under the same license as the xlwings package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xlwings 0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 21:02+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../api/exceptions.md:1
+msgid "Exceptions"
+msgstr ""
+
+#: ../../../api/exceptions.md:3
+msgid ""
+"All exceptions that xlwings raises itself are subclasses of "
+"`xw.XlwingsError`."
+msgstr ""
+
+#: ../../../api/exceptions.md:1
+msgid "Base class of the errors that xlwings raises."
+msgstr ""
+
+#: ../../../api/exceptions.md:1
+msgid ""
+"Raised when a sheet, address or named range doesn't exist (xlwings Reader, "
+"xlwings Server and xlwings Lite)."
+msgstr ""
+
+#: ../../../api/exceptions.md:1
+msgid ""
+"Raised when a chart or picture name is already used on the sheet, e.g. by "
+"{meth}`Pictures.add <xlwings.main.Pictures.add>` without `update=True`."
+msgstr ""
+
+#: ../../../api/exceptions.md:1
+msgid "Raised when an xlwings PRO feature can't find a valid license key."
+msgstr ""
+
+#: ../../../api/exceptions.md:1
+msgid ""
+"Raised when an object handle can't be resolved from the object cache, e.g., "
+"because the cached object has expired or been evicted. Carries the cache "
+"`key` so that the caller can render a \"stale\" object handle instead of a "
+"hard error."
+msgstr ""
+
+#: ../../../api/exceptions.md:1
+msgid ""
+"Raised when Office.js work in a {meth}`Book.officejs "
+"<xlwings.Book.officejs>` session fails (xlwings Lite only)."
+msgstr ""
+
+#: ../../../api/exceptions.md:3
+msgid ""
+"This happens when Excel rejects what `await ctx.sync()` or the end of the "
+"session sent, when recorded code can't run (e.g. a method that doesn't "
+"exist), and when an Office.js object is used as a value before the property "
+"is loaded and synced. After a failed sync, the session can't sync again and "
+"discards its unsynced work when it ends. What was synced before stays "
+"applied, and the failed sync may have applied part of its changes."
+msgstr ""
+
+#: ../../../api/exceptions.md:5
+msgid "It has the following attributes:"
+msgstr ""
+
+#: ../../../api/exceptions.md:7
+msgid ""
+"`code`: Office.js error code such as `\"ItemNotFound\"`, if there is one."
+msgstr ""
+
+#: ../../../api/exceptions.md:8
+msgid "`name`: Name of the JavaScript error, such as `\"RichApi.Error\"`."
+msgstr ""
+
+#: ../../../api/exceptions.md:9
+msgid ""
+"`op`: The recorded expression that failed, such as "
+"`context.workbook.worksheets.getItem(\"Sheet1\").getRange(\"A1\").nope()`, "
+"or `book.sheets[\"Sheet1\"][\"$A$1\"].api.nope()` for an object from `.api`. "
+"`None` for errors that Excel reports for a whole sync."
+msgstr ""
+
+#: ../../../api/exceptions.md:10
+msgid ""
+"`debug_info`: The `debugInfo` of an Office.js error as a dictionary, e.g. "
+"with the `errorLocation`."
+msgstr ""
+
+#: ../../../api/exceptions.md:1
+msgid ""
+"Raised when a Wingman dry run in xlwings Lite reaches an Office.js write."
+msgstr ""
+
+#: ../../../api/exceptions.md:3
+msgid ""
+"A dry run withholds workbook writes. It can't continue past an Office.js "
+"write, because the code after it may depend on objects that the write would "
+"have created, so the preview ends here. Nothing from the withheld sync is "
+"written, and the session discards its unsynced work when it ends."
+msgstr ""
