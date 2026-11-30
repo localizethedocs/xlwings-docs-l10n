@@ -1,0 +1,317 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Zoomer Analytics LLC
+# This file is distributed under the same license as the xlwings package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xlwings stable\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 20:37+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../api/events.md:1
+msgid "Event handlers"
+msgstr ""
+
+#: ../../../api/events.md:3
+msgid ""
+"Event handlers are functions that run automatically when an event occurs, "
+"e.g., when the Python runtime starts or when cells change. They're currently "
+"supported by xlwings Lite, see [Event handlers](https://lite.xlwings.org/"
+"event-handlers) for the events it supports, their options, and how handlers "
+"run."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs the decorated function automatically when an event occurs."
+msgstr ""
+
+#: ../../../api/events.md:3
+msgid ""
+"The handler takes exactly one parameter annotated with {class}`Book "
+"<xlwings.Book>` or {class}`BookAsync <xlwings.BookAsync>` and optionally one "
+"parameter annotated with {class}`Event <xlwings.Event>`; both are injected. "
+"Handlers may be sync or async. Apply `@xw.on` several times to subscribe one "
+"function to several events. Stack it with {func}`script <xlwings.script>` "
+"(in either order) to also make the handler runnable manually."
+msgstr ""
+
+#: ../../../api/events.md:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../../xlwings/events.py:docstring of xlwings.events.on:8
+msgid ""
+"The normalized event name, e.g. ``\"runtime.startup\"`` or "
+"``xw.events.RUNTIME_STARTUP``."
+msgstr ""
+
+#: ../../../api/events.md:0
+msgid "Keyword Arguments"
+msgstr ""
+
+#: ../../../../xlwings/events.py:docstring of xlwings.events.on:10
+msgid ""
+"Event options, e.g. filters. The runtime validates them and reports unknown "
+"options or options that don't apply to the event."
+msgstr ""
+
+#: ../../../api/events.md:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../../xlwings/events.py:docstring of xlwings.events.on:12
+msgid ""
+"A decorator that returns the function unchanged, with the trigger attached."
+msgstr ""
+
+#: ../../../api/events.md:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../../xlwings/events.py:docstring of xlwings.events.on:17
+msgid "Examples"
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Describes the event that triggered a handler."
+msgstr ""
+
+#: ../../../api/events.md:3
+msgid ""
+"The runtime injects it into a parameter annotated with `xw.Event`. When a "
+"handler is also a script (`@xw.script`) and runs manually, there is no event "
+"and the parameter receives `None`, so annotate it as `event: xw.Event | "
+"None`."
+msgstr ""
+
+#: ../../../api/events.md:5
+msgid ""
+"Events compare by all their attributes, including `raw`. They aren't "
+"hashable."
+msgstr ""
+
+#: ../../../api/events.md:7
+msgid "Its attributes are:"
+msgstr ""
+
+#: ../../../api/events.md:9
+msgid "`name`: The normalized event name, e.g. `\"runtime.startup\"`."
+msgstr ""
+
+#: ../../../api/events.md:10
+msgid "`sheet`: Name of the sheet the event refers to, if any."
+msgstr ""
+
+#: ../../../api/events.md:11
+msgid ""
+"`address`: Address the event refers to, if any. For coalesced events, the "
+"comma-separated union of their addresses, e.g. `\"B2,B5:B6\"`."
+msgstr ""
+
+#: ../../../api/events.md:12
+msgid ""
+"`source`: `\"local\"` or `\"remote\"` (coauthor), if the event reports it."
+msgstr ""
+
+#: ../../../api/events.md:13
+msgid "`count`: Number of raw events coalesced into this one."
+msgstr ""
+
+#: ../../../api/events.md:14
+msgid "`stale`: `True` if the event waited long before the handler ran."
+msgstr ""
+
+#: ../../../api/events.md:15
+msgid ""
+"`change_type`: The kind of change, e.g. `\"range_edited\"` or "
+"`\"row_inserted\"` for `worksheet.changed`, or `\"reply_added\"` for "
+"`comment.changed`, if the event reports it."
+msgstr ""
+
+#: ../../../api/events.md:16
+msgid ""
+"`before`: The value before the change, if the event reports it, e.g. the old "
+"cell value for `worksheet.changed` on a single cell, or the old name for "
+"`worksheet.name_changed`."
+msgstr ""
+
+#: ../../../api/events.md:17
+msgid "`after`: The value after the change, if the event reports it."
+msgstr ""
+
+#: ../../../api/events.md:18
+msgid "`table`: Name of the table the event refers to, for table events."
+msgstr ""
+
+#: ../../../api/events.md:19
+msgid "`chart`: Name of the chart the event refers to, for chart events."
+msgstr ""
+
+#: ../../../api/events.md:20
+msgid "`shape`: Name of the shape the event refers to, for shape events."
+msgstr ""
+
+#: ../../../api/events.md:21
+msgid ""
+"`raw`: The event arguments as reported by the runtime, for fields that "
+"aren't normalized."
+msgstr ""
+
+#: ../../../api/events.md:11
+msgid "Event names"
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid ""
+"Constants for the event names accepted by {func}`xlwings.on`, which you can "
+"use instead of the strings, e.g., `xw.events.WORKSHEET_CHANGED` for "
+"`\"worksheet.changed\"`. The event names are normalized, namespaced strings "
+"that are the stable xlwings API; the runtime (e.g. xlwings Lite) maps them "
+"to the underlying Office.js events."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid ""
+"Runs once per Python runtime activation, after the workbook code has "
+"imported."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid ""
+"Runs when the workbook is activated, e.g. when switching back to its window."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when the selection changes on any sheet."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet is activated."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet is deactivated."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet is added."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet is deleted."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid ""
+"Runs when cells on a worksheet change, e.g. when a value is entered or a row "
+"is deleted."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet has been recalculated."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when the selection changes on a sheet."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when the format of cells changes, e.g. a fill color."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a formula changes in a cell that already had a formula."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when rows are sorted."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when columns are sorted."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a cell is clicked with the mouse."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when rows are hidden or unhidden."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet is protected or unprotected."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet is renamed."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet is hidden or unhidden."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a sheet is moved to another position."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a table is added."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a table is deleted."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when cells of a table change."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when the selection changes within a table."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a chart is activated, e.g. by clicking it."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a chart is deactivated."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a chart is added."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a chart is deleted."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a comment is added."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid ""
+"Runs when a comment is edited, resolved, or reopened, or a reply changes."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a comment is deleted."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a shape is activated, e.g. by clicking it."
+msgstr ""
+
+#: ../../../api/events.md:1
+msgid "Runs when a shape is deactivated."
+msgstr ""
