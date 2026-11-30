@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-11-30 20:37+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -121,6 +121,13 @@ msgstr ""
 msgid ""
 "Returns the native object (`pywin32` or `appscript` obj) of the engine being "
 "used."
+msgstr ""
+
+#: ../../../api/range.md:3
+msgid ""
+"In xlwings Lite, this is the Office.js `Range` in the open {meth}"
+"`Book.officejs <xlwings.Book.officejs>` session. Outside of a session, it "
+"raises an `XlwingsError`."
 msgstr ""
 
 #: ../../../api/range.md:1

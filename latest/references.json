@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-10-23 09:26:33 +0200",
-      "hash" : "5b38a61c81d0730e23828d6de812a0da54cecb49",
-      "title" : "changelog"
+      "date" : "2026-11-30 21:14:18 +0100",
+      "hash" : "2a2c983b6c3329df3534544a0dbb138ee85f45df",
+      "title" : "Merge pull request #2806 from xlwings/lifecycle-events"
     }
   },
   "type" : "branch",
