@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-12-07 21:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -76,29 +76,34 @@ msgid ""
 "This corresponds to `MsgBox` in VBA, shows an alert/message box and returns "
 "the value of the pressed button. For xlwings Server, instead of returning a "
 "value, the function accepts the name of a callback to which it will supply "
-"the value of the pressed button."
-msgstr ""
-
-#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:9
-msgid "The message to be displayed."
-msgstr ""
-
-#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:10
-msgid "The title of the alert."
+"the value of the pressed button. In xlwings Lite, the alert is shown without "
+"waiting for a button: use {meth}`alert_async <xlwings.App.alert_async>` to "
+"get the pressed button."
 msgstr ""
 
 #: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:11
+#: xlwings.main.App.alert_async:8
+msgid "The message to be displayed."
+msgstr ""
+
+#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:12
+#: xlwings.main.App.alert_async:9
+msgid "The title of the alert."
+msgstr ""
+
+#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:13
+#: xlwings.main.App.alert_async:10
 msgid ""
 "Can be either ``\"ok\"``, ``\"ok_cancel\"``, ``\"yes_no\"``, or "
 "``\"yes_no_cancel\"``."
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:13
+#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:15
 msgid ""
 "Can be ``\"info\"`` or ``\"critical\"``. Not supported by Google Sheets."
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:15
+#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:17
 msgid ""
 "Only used by xlwings Server: you can provide the name of a function that "
 "will be called with the value of the pressed button as argument. The "
@@ -109,14 +114,38 @@ msgstr ""
 msgid "Returns"
 msgstr ""
 
-#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:20
+#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert:22
 msgid ""
-"``None`` when used with xlwings Server, otherwise the value of the pressed "
-"button in lowercase: ``\"ok\"``, ``\"cancel\"``, ``\"yes\"``, ``\"no\"``."
+"``None`` when used with xlwings Server or xlwings Lite, otherwise the value "
+"of the pressed button in lowercase: ``\"ok\"``, ``\"cancel\"``, ``\"yes\"``, "
+"``\"no\"``."
 msgstr ""
 
 #: ../../../api/app.md:0
 msgid "Return type"
+msgstr ""
+
+#: ../../../api/app.md:1
+msgid ""
+"Shows an alert/message box like {meth}`alert <xlwings.App.alert>` and waits "
+"until it's closed. Use it to ask the user for confirmation or a yes/no "
+"question. Changes to the workbook that the script made before are applied to "
+"Excel first."
+msgstr ""
+
+#: ../../../api/app.md:3
+msgid "Requires xlwings Lite."
+msgstr ""
+
+#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert_async:11
+msgid "Can be ``\"info\"`` or ``\"critical\"``."
+msgstr ""
+
+#: ../../../../xlwings/main.py:docstring of xlwings.main.App.alert_async:13
+msgid ""
+"``\"ok\"``, ``\"cancel\"``, ``\"yes\"``, ``\"no\"``. Closing the alert "
+"without a button returns ``\"cancel\"`` if there's a Cancel button, "
+"``\"ok\"`` for an alert with only an OK button, and ``None`` otherwise."
 msgstr ""
 
 #: ../../../api/app.md:1
@@ -168,10 +197,6 @@ msgstr ""
 
 #: ../../../api/app.md:1
 msgid "Returns the selected cells as Range, fetched live from Excel."
-msgstr ""
-
-#: ../../../api/app.md:3
-msgid "Requires xlwings Lite."
 msgstr ""
 
 #: ../../../api/app.md:1
