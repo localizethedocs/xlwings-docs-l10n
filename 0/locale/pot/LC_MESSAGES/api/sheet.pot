@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:56+0000\n"
+"POT-Creation-Date: 2026-12-07 21:24+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -35,11 +35,11 @@ msgid ""
 "used."
 msgstr ""
 
-#: ../../../api/sheet.md:4
+#: ../../../api/sheet.md:3
 msgid ""
-"In xlwings Lite, this is the remote backend's internal worksheet data "
-"dictionary. It does not expose the Office.js API; use the public xlwings "
-"methods and properties for workbook operations."
+"In xlwings Lite, this is the Office.js `Worksheet` in the open {meth}"
+"`Book.officejs <xlwings.Book.officejs>` session. Outside of a session, it "
+"raises an `XlwingsError`."
 msgstr ""
 
 #: ../../../api/sheet.md:1
