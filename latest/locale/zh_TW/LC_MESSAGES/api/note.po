@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-12-15 04:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -48,7 +48,7 @@ msgid ""
 msgstr ""
 
 #: ../../../api/note.md:1
-msgid "The note's author. In xlwings Lite, use `await get_author()`."
+msgid "The note's author. In xlwings Studio, use `await get_author()`."
 msgstr ""
 
 #: ../../../api/note.md:1
@@ -60,7 +60,7 @@ msgid "Read the note's author from Excel; return `None` if the note is gone."
 msgstr ""
 
 #: ../../../api/note.md:3
-msgid "Requires xlwings Lite."
+msgid "Requires xlwings Studio."
 msgstr ""
 
 #: ../../../api/note.md:0
@@ -77,7 +77,7 @@ msgstr ""
 
 #: ../../../api/note.md:1
 msgid ""
-"The cell containing this note. In xlwings Lite, use `await get_location()`."
+"The cell containing this note. In xlwings Studio, use `await get_location()`."
 msgstr ""
 
 #: ../../../api/note.md:1

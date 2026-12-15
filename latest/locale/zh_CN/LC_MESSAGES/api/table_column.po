@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-12-15 04:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -32,7 +32,7 @@ msgstr ""
 
 #: ../../../api/table_column.md:1
 msgid ""
-"Data cells, excluding header and totals. In xlwings Lite, use `await "
+"Data cells, excluding header and totals. In xlwings Studio, use `await "
 "get_data_body_range()`."
 msgstr ""
 
@@ -42,7 +42,7 @@ msgid ""
 msgstr ""
 
 #: ../../../api/table_column.md:1
-msgid "Fetch this column's current data cells in xlwings Lite."
+msgid "Fetch this column's current data cells in xlwings Studio."
 msgstr ""
 
 #: ../../../api/table_column.md:0
@@ -50,7 +50,7 @@ msgid "Return type"
 msgstr ""
 
 #: ../../../api/table_column.md:1
-msgid "Fetch this column's current range in xlwings Lite."
+msgid "Fetch this column's current range in xlwings Studio."
 msgstr ""
 
 #: ../../../api/table_column.md:1
@@ -62,5 +62,5 @@ msgid "The column header."
 msgstr ""
 
 #: ../../../api/table_column.md:1
-msgid "All cells in this column. In xlwings Lite, use `await get_range()`."
+msgid "All cells in this column. In xlwings Studio, use `await get_range()`."
 msgstr ""

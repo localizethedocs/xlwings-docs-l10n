@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-12-15 04:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -24,7 +24,7 @@ msgstr ""
 #: ../../../api/comment_reply.md:3
 msgid ""
 "Replies belong to a [](comment.md). Use `comment.add_reply(text)` to add a "
-"reply, and `await comment.get_replies()` in xlwings Lite to enumerate them."
+"reply, and `await comment.get_replies()` in xlwings Studio to enumerate them."
 msgstr ""
 
 #: ../../../api/comment_reply.md:1
@@ -40,7 +40,7 @@ msgid "Read the reply text, or `None` if it was deleted."
 msgstr ""
 
 #: ../../../api/comment_reply.md:3
-msgid "Requires xlwings Lite."
+msgid "Requires xlwings Studio."
 msgstr ""
 
 #: ../../../api/comment_reply.md:0
@@ -48,5 +48,5 @@ msgid "Return type"
 msgstr ""
 
 #: ../../../api/comment_reply.md:1
-msgid "Reply text. In xlwings Lite, use `await get_text()`."
+msgid "Reply text. In xlwings Studio, use `await get_text()`."
 msgstr ""

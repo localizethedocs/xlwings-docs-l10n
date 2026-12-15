@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-12-15 04:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -98,13 +98,13 @@ msgstr ""
 
 #: ../../../api/border.md:3
 msgid ""
-"`None` for a removed border. xlwings Lite and xlwings Server report a mixed "
-"side differently than the classic xlwings engines, see {meth}"
+"`None` for a removed border. xlwings Studio and xlwings Server report a "
+"mixed side differently than the classic xlwings engines, see {meth}"
 "`get_line_style() <xlwings.main.Border.get_line_style>`."
 msgstr ""
 
 #: ../../../api/border.md:7 ../../../api/border.md:10
-msgid "Requires xlwings Lite."
+msgid "Requires xlwings Studio."
 msgstr ""
 
 #: ../../../api/border.md:0
@@ -118,7 +118,7 @@ msgstr ""
 #: ../../../api/border.md:3
 msgid ""
 "`\"none\"` for a missing border. No engine detects a side whose segments "
-"differ from cell to cell, but xlwings Lite and xlwings Server report a "
+"differ from cell to cell, but xlwings Studio and xlwings Server report a "
 "different value than the classic xlwings engines do: an edge reports its "
 "first segment's value rather than the range's, and an inside border of a "
 "range whose cells don't share the same border formatting reads `\"none\"` "
@@ -131,7 +131,7 @@ msgstr ""
 
 #: ../../../api/border.md:3
 msgid ""
-"xlwings Lite and xlwings Server report a mixed side differently than the "
+"xlwings Studio and xlwings Server report a mixed side differently than the "
 "classic xlwings engines, see {meth}`get_line_style() "
 "<xlwings.main.Border.get_line_style>`."
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-12-15 04:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -34,7 +34,7 @@ msgstr ""
 #: ../../../api/chart_axis.md:3
 msgid ""
 "Use {meth}`set` to change several attributes in one operation. On xlwings "
-"Lite, use the asynchronous getters to fetch the current values from Excel."
+"Studio, use the asynchronous getters to fetch the current values from Excel."
 msgstr ""
 
 #: ../../../api/chart_axis.md:1
@@ -64,7 +64,7 @@ msgid ""
 msgstr ""
 
 #: ../../../api/chart_axis.md:3
-msgid "Requires xlwings Lite."
+msgid "Requires xlwings Studio."
 msgstr ""
 
 #: ../../../api/chart_axis.md:0

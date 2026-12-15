@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-12-15 04:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -48,39 +48,39 @@ msgstr ""
 msgid "**Syntax:**"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:20
 msgid "Action"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:20
 msgid "**Range objects**"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:20
 msgid "**UDFs**"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:20
 msgid "**reading**"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:22
 msgid "`myrange.options(convert=None, **kwargs).value`"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:22
 msgid "`@arg('x', convert=None, **kwargs)`"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:22
 msgid "**writing**"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:23
 msgid "`myrange.options(convert=None, **kwargs).value = myvalue`"
 msgstr ""
 
-#: ../../../converters.md:0
+#: ../../../converters.md:23
 msgid "`@ret(convert=None, **kwargs)`"
 msgstr ""
 
@@ -286,19 +286,19 @@ msgid ""
 "into row chunks automatically: reads above 4,000,000 cells (1,500,000 on "
 "macOS, where a bigger AppleScript reply fails) and writes above 100,000 "
 "cells are chunked with classic xlwings (Windows and macOS) and the remote "
-"engines (xlwings Lite and xlwings Server). This reduces timeout and memory "
-"pressure with classic xlwings. For xlwings Lite's asynchronous `await "
+"engines (xlwings Studio and xlwings Server). This reduces timeout and memory "
+"pressure with classic xlwings. For xlwings Studio's asynchronous `await "
 "myrange.get_value()` reads, automatic chunking keeps each Office.js read "
 "below its all-platform 5,000,000-cell limit. xlwings Server and synchronous "
-"xlwings Lite books still load cell values eagerly before Python conversion; "
-"Python-side chunking does not protect that initial transfer from the limit. "
-"Use an async book in xlwings Lite to avoid that eager transfer. xlwings "
-"Reader (`mode=\"r\"`) reads unchunked by default. Chunking applies to the "
-"normal value pipeline, including DataFrames, NumPy arrays, lists, scalar "
-"fills, and formula writes; `raw_value` is not chunked. With classic xlwings, "
-"scalar fills are never chunked, even with an explicit `chunksize`: Excel "
-"fills a scalar in a single call, so a formula like `=A1*2` keeps adjusting "
-"its relative references across the whole range."
+"xlwings Studio books still load cell values eagerly before Python "
+"conversion; Python-side chunking does not protect that initial transfer from "
+"the limit. Use an async book in xlwings Studio to avoid that eager transfer. "
+"xlwings Reader (`mode=\"r\"`) reads unchunked by default. Chunking applies "
+"to the normal value pipeline, including DataFrames, NumPy arrays, lists, "
+"scalar fills, and formula writes; `raw_value` is not chunked. With classic "
+"xlwings, scalar fills are never chunked, even with an explicit `chunksize`: "
+"Excel fills a scalar in a single call, so a formula like `=A1*2` keeps "
+"adjusting its relative references across the whole range."
 msgstr ""
 
 #: ../../../converters.md:209

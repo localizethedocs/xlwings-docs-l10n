@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:32+0000\n"
+"POT-Creation-Date: 2026-12-15 04:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -36,7 +36,7 @@ msgid "Delete this table row. Excel may shift cells below the table upward."
 msgstr ""
 
 #: ../../../api/table_row.md:1
-msgid "Fetch this row's cells. Use this method for xlwings Lite readback."
+msgid "Fetch this row's cells. Use this method for xlwings Studio readback."
 msgstr ""
 
 #: ../../../api/table_row.md:0
@@ -48,5 +48,5 @@ msgid "One-based position within the table's data rows."
 msgstr ""
 
 #: ../../../api/table_row.md:1
-msgid "Cells in this row. In xlwings Lite, use `await get_range()`."
+msgid "Cells in this row. In xlwings Studio, use `await get_range()`."
 msgstr ""
