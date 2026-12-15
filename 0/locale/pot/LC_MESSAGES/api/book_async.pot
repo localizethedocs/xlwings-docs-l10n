@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:56+0000\n"
+"POT-Creation-Date: 2026-12-15 04:44+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,7 +22,7 @@ msgid "BookAsync"
 msgstr ""
 
 #: ../../../api/book_async.md:1
-msgid "Type hint for the async API in xlwings Lite scripts."
+msgid "Type hint for the async API in xlwings Studio scripts."
 msgstr ""
 
 #: ../../../api/book_async.md:3
@@ -34,6 +34,6 @@ msgstr ""
 
 #: ../../../api/book_async.md:16
 msgid ""
-"At runtime it's a plain `Book`; the annotation only signals xlwings Lite to "
-"skip loading the values of the entire book up front."
+"At runtime it's a plain `Book`; the annotation only signals xlwings Studio "
+"to skip loading the values of the entire book up front."
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:56+0000\n"
+"POT-Creation-Date: 2026-12-15 04:44+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -123,6 +123,13 @@ msgid ""
 "used."
 msgstr ""
 
+#: ../../../api/range.md:3
+msgid ""
+"In xlwings Studio, this is the Office.js `Range` in the open {meth}"
+"`Book.officejs <xlwings.Book.officejs>` session. Outside of a session, it "
+"raises an `XlwingsError`."
+msgstr ""
+
 #: ../../../api/range.md:1
 msgid ""
 "Autofills the destination Range. Note that the destination Range must "
@@ -219,7 +226,8 @@ msgstr ""
 msgid ""
 "The unit depends on the engine: **characters** with classic xlwings, where "
 "one unit is the width of one character in the Normal style (for proportional "
-"fonts, the character 0), and **points** with xlwings Server and xlwings Lite."
+"fonts, the character 0), and **points** with xlwings Server and xlwings "
+"Studio."
 msgstr ""
 
 #: ../../../api/range.md:5
@@ -248,7 +256,7 @@ msgstr ""
 
 #: ../../../api/range.md:1
 msgid ""
-"The cell's threaded comment. In xlwings Lite, use `await get_comment()`."
+"The cell's threaded comment. In xlwings Studio, use `await get_comment()`."
 msgstr ""
 
 #: ../../../api/range.md:1
@@ -257,8 +265,8 @@ msgstr ""
 
 #: ../../../api/range.md:3
 msgid ""
-"In xlwings Lite, use `await sheet[\"A1:D10\"].get_conditional_formats()` for "
-"inspection; `sheet[\"A1:D10\"].conditional_formats.clear()` remains "
+"In xlwings Studio, use `await sheet[\"A1:D10\"].get_conditional_formats()` "
+"for inspection; `sheet[\"A1:D10\"].conditional_formats.clear()` remains "
 "available."
 msgstr ""
 
@@ -310,8 +318,8 @@ msgstr ""
 
 #: ../../../api/range.md:3
 msgid ""
-"Use it to create, replace, or remove a validation rule. On xlwings Lite, use "
-"{meth}`Range.get_data_validation` instead."
+"Use it to create, replace, or remove a validation rule. On xlwings Studio, "
+"use {meth}`Range.get_data_validation` instead."
 msgstr ""
 
 #: ../../../api/range.md:1
@@ -339,7 +347,7 @@ msgstr ""
 
 #: ../../../api/range.md:4
 msgid ""
-"For async workbook reads in xlwings Lite, use {meth}`get_expanded_range "
+"For async workbook reads in xlwings Studio, use {meth}`get_expanded_range "
 "<xlwings.Range.get_expanded_range>`."
 msgstr ""
 
@@ -349,7 +357,7 @@ msgstr ""
 
 #: ../../../api/range.md:1
 msgid ""
-"Find the first matching cell or return `None`; in xlwings Lite, use `await "
+"Find the first matching cell or return `None`; in xlwings Studio, use `await "
 "rng.find(...)`."
 msgstr ""
 
@@ -384,7 +392,7 @@ msgid "With classic xlwings:"
 msgstr ""
 
 #: ../../../api/range.md:11
-msgid "In xlwings Lite, await the same search:"
+msgid "In xlwings Studio, await the same search:"
 msgstr ""
 
 #: ../../../api/range.md:1
@@ -409,9 +417,9 @@ msgstr ""
 #: ../../../api/range.md:5
 msgid ""
 "For dynamic-array formulas with classic xlwings, use {attr}`formula2 "
-"<xlwings.Range.formula2>`. In xlwings Lite, both properties write through "
+"<xlwings.Range.formula2>`. In xlwings Studio, both properties write through "
 "the same Office.js formula API, which supports dynamic arrays. Synchronous "
-"formula reads are not supported in xlwings Lite; use `await "
+"formula reads are not supported in xlwings Studio; use `await "
 "rng.get_formula()`."
 msgstr ""
 
@@ -423,8 +431,8 @@ msgstr ""
 
 #: ../../../api/range.md:5
 msgid ""
-"In xlwings Lite, this property writes through the same Office.js formula API "
-"as {attr}`formula <xlwings.Range.formula>`. Read formulas with `await "
+"In xlwings Studio, this property writes through the same Office.js formula "
+"API as {attr}`formula <xlwings.Range.formula>`. Read formulas with `await "
 "rng.get_formula()`; there is no separate `get_formula2()` method."
 msgstr ""
 
@@ -470,7 +478,7 @@ msgstr ""
 
 #: ../../../api/range.md:3 ../../../api/range.md:5 ../../../api/range.md:6
 #: ../../../api/range.md:7 ../../../api/range.md:8
-msgid "Requires xlwings Lite."
+msgid "Requires xlwings Studio."
 msgstr ""
 
 #: ../../../api/range.md:1
@@ -521,7 +529,7 @@ msgstr ""
 #: ../../../api/range.md:3
 msgid ""
 "Rules are returned from highest to lowest evaluation priority. Requires "
-"xlwings Lite."
+"xlwings Studio."
 msgstr ""
 
 #: ../../../api/range.md:1
@@ -558,7 +566,7 @@ msgstr ""
 
 #: ../../../api/range.md:5
 msgid ""
-"Requires xlwings Lite. Like other asynchronous getters, it flushes pending "
+"Requires xlwings Studio. Like other asynchronous getters, it flushes pending "
 "actions first, so expansion sees earlier writes in the same script. Captured "
 "writes in a dry run remain unapplied. When the intended dimensions are "
 "already known, construct the range directly instead."
@@ -652,7 +660,7 @@ msgstr ""
 
 #: ../../../api/range.md:1
 msgid ""
-"Return matching rectangular areas; in xlwings Lite, use `await "
+"Return matching rectangular areas; in xlwings Studio, use `await "
 "rng.get_special_cells(...)`."
 msgstr ""
 
@@ -747,8 +755,8 @@ msgstr ""
 #: ../../../api/range.md:9
 msgid ""
 "Reading this property synchronously requires classic xlwings. Setting it is "
-"also supported with xlwings Lite and xlwings Server; in xlwings Lite, read "
-"it via {meth}`get_horizontal_alignment() "
+"also supported with xlwings Studio and xlwings Server; in xlwings Studio, "
+"read it via {meth}`get_horizontal_alignment() "
 "<xlwings.Range.get_horizontal_alignment>`."
 msgstr ""
 
@@ -915,7 +923,7 @@ msgstr ""
 #: ../../../api/range.md:3
 msgid ""
 "Options apply to both {attr}`value <xlwings.Range.value>` and, in xlwings "
-"Lite, {meth}`get_value <xlwings.Range.get_value>`. For example, "
+"Studio, {meth}`get_value <xlwings.Range.get_value>`. For example, "
 "`rng.options(ndim=2).value` and `await rng.options(ndim=2).get_value()` both "
 "request a two-dimensional result. Converter-specific options are described "
 "in `converters`."
@@ -986,7 +994,7 @@ msgstr ""
 
 #: ../../../api/range.md:9
 msgid ""
-"In xlwings Lite, inside an asynchronous script with a supplied `book` "
+"In xlwings Studio, inside an asynchronous script with a supplied `book` "
 "parameter:"
 msgstr ""
 
@@ -1123,7 +1131,7 @@ msgstr ""
 
 #: ../../../api/range.md:3
 msgid ""
-"In xlwings Lite, `path` is required and the export is queued like other "
+"In xlwings Studio, `path` is required and the export is queued like other "
 "workbook actions: the file exists only after the script returns or you call "
 "`await book.flush()`. Flush before reading the file within the same script."
 msgstr ""
@@ -1137,7 +1145,8 @@ msgstr ""
 
 #: ../../../api/range.md:1
 msgid ""
-"Inside an asynchronous xlwings Lite script with a supplied `book` parameter:"
+"Inside an asynchronous xlwings Studio script with a supplied `book` "
+"parameter:"
 msgstr ""
 
 #: ../../../api/range.md:1
@@ -1168,7 +1177,7 @@ msgstr ""
 
 #: ../../../api/range.md:5
 msgid ""
-"In xlwings Lite, reads use the cell values loaded for the script. A script "
+"In xlwings Studio, reads use the cell values loaded for the script. A script "
 "annotated with {class}`BookAsync <xlwings.BookAsync>` does not preload cell "
 "values: use `await rng.get_value()` to read them."
 msgstr ""
@@ -1187,8 +1196,8 @@ msgstr ""
 #: ../../../api/range.md:7
 msgid ""
 "Reading this property synchronously requires classic xlwings. Setting it is "
-"also supported with xlwings Lite and xlwings Server; in xlwings Lite, read "
-"it via {meth}`get_vertical_alignment() "
+"also supported with xlwings Studio and xlwings Server; in xlwings Studio, "
+"read it via {meth}`get_vertical_alignment() "
 "<xlwings.Range.get_vertical_alignment>`."
 msgstr ""
 
