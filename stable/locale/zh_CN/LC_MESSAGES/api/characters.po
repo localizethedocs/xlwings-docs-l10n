@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:33+0000\n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -60,7 +60,7 @@ msgid "`None` if the shape holds no text."
 msgstr ""
 
 #: ../../../api/characters.md:5
-msgid "Requires xlwings Lite."
+msgid "Requires xlwings Studio."
 msgstr ""
 
 #: ../../../api/characters.md:0

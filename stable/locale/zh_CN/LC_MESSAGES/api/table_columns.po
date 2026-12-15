@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:33+0000\n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -24,8 +24,8 @@ msgstr ""
 #: ../../../api/table_columns.md:1
 msgid ""
 "Table columns. Collection lookup is zero-based; column indexes are one-"
-"based. For a newly created table in xlwings Lite, call `await sheet.load()` "
-"before accessing its columns, then obtain the table again."
+"based. For a newly created table in xlwings Studio, call `await "
+"sheet.load()` before accessing its columns, then obtain the table again."
 msgstr ""
 
 #: ../../../../xlwings/main.py:docstring of xlwings.main.TableColumns:8
@@ -53,5 +53,5 @@ msgid "Returns the number of objects in the collection."
 msgstr ""
 
 #: ../../../api/table_columns.md:1
-msgid "Fetch the current column count in xlwings Lite."
+msgid "Fetch the current column count in xlwings Studio."
 msgstr ""

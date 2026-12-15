@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:33+0000\n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -82,7 +82,7 @@ msgid ""
 msgstr ""
 
 #: ../../../api/chart.md:3 ../../../api/chart.md:5 ../../../api/chart.md:6
-msgid "Requires xlwings Lite."
+msgid "Requires xlwings Studio."
 msgstr ""
 
 #: ../../../api/chart.md:0
@@ -137,8 +137,8 @@ msgstr ""
 
 #: ../../../api/chart.md:4
 msgid ""
-"On xlwings Lite and xlwings Server, reading it only works after it has been "
-"set in the same script, either via this property or via "
+"On xlwings Studio and xlwings Server, reading it only works after it has "
+"been set in the same script, either via this property or via "
 "`set_source_data(plot_by=...)`."
 msgstr ""
 
@@ -171,7 +171,7 @@ msgstr ""
 
 #: ../../../api/chart.md:3
 msgid ""
-"In xlwings Lite, use {meth}`get_series` before inspecting or indexing the "
+"In xlwings Studio, use {meth}`get_series` before inspecting or indexing the "
 "collection."
 msgstr ""
 
@@ -228,8 +228,8 @@ msgstr ""
 
 #: ../../../api/chart.md:8
 msgid ""
-"On xlwings Lite and xlwings Server, reading it only works after it has been "
-"set in the same script."
+"On xlwings Studio and xlwings Server, reading it only works after it has "
+"been set in the same script."
 msgstr ""
 
 #: ../../../api/chart.md:1
@@ -240,8 +240,8 @@ msgstr ""
 
 #: ../../../api/chart.md:9
 msgid ""
-"On xlwings Lite and xlwings Server, reading the title only works after it "
-"has been set in the same script. In xlwings Lite, use {meth}`get_title` to "
+"On xlwings Studio and xlwings Server, reading the title only works after it "
+"has been set in the same script. In xlwings Studio, use {meth}`get_title` to "
 "fetch the title of any chart."
 msgstr ""
 
@@ -270,9 +270,9 @@ msgstr ""
 
 #: ../../../api/chart.md:3
 msgid ""
-"In xlwings Lite, the export is queued like other workbook actions: the file "
-"exists only after the script returns or you call `await book.flush()`. Flush "
-"before reading the file within the same script."
+"In xlwings Studio, the export is queued like other workbook actions: the "
+"file exists only after the script returns or you call `await book.flush()`. "
+"Flush before reading the file within the same script."
 msgstr ""
 
 #: ../../../../xlwings/main.py:docstring of xlwings.main.Chart.to_png:8

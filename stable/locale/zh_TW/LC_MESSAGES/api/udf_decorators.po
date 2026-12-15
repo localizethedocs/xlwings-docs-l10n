@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:33+0000\n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -24,7 +24,7 @@ msgstr "UDF 裝飾器"
 #: ../../../api/udf_decorators.md:3
 msgid ""
 "Each parameter states which integrations support it. **All integrations** "
-"means xlwings Lite, xlwings Server, and classic xlwings on Windows (VBA "
+"means xlwings Studio, xlwings Server, and classic xlwings on Windows (VBA "
 "integration)."
 msgstr ""
 
@@ -38,7 +38,7 @@ msgid ""
 "and return converters; {func}`arg <xlwings.arg>` and {func}`ret "
 "<xlwings.ret>` provide explicit converter options. The function's docstring "
 "supplies its description in Excel. Classic xlwings registers functions with "
-"**Import Python UDFs**; xlwings Lite and xlwings Server register them when "
+"**Import Python UDFs**; xlwings Studio and xlwings Server register them when "
 "the project is loaded."
 msgstr ""
 
@@ -61,17 +61,18 @@ msgstr ""
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
 #: xlwings.pro.udfs_officejs.xlfunc:11
 msgid ""
-"**xlwings Lite and xlwings Server only.** Excel-facing name, preserving the "
-"supplied spelling. By default, Excel uses the uppercase Python function name."
+"**xlwings Studio and xlwings Server only.** Excel-facing name, preserving "
+"the supplied spelling. By default, Excel uses the uppercase Python function "
+"name."
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
 #: xlwings.pro.udfs_officejs.xlfunc:12
 msgid ""
-"**xlwings Lite and xlwings Server only.** Function namespace, overriding the "
-"module-level ``__xlwings_func_namespace__``. An empty string suppresses that "
-"module-level namespace. A namespace configured in the add-in manifest is "
-"prepended separately."
+"**xlwings Studio and xlwings Server only.** Function namespace, overriding "
+"the module-level ``__xlwings_func_namespace__``. An empty string suppresses "
+"that module-level namespace. A namespace configured in the add-in manifest "
+"is prepended separately."
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
@@ -84,7 +85,7 @@ msgstr ""
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
 #: xlwings.pro.udfs_officejs.xlfunc:14
 msgid ""
-"**xlwings Lite and xlwings Server only.** Cache custom-function results in "
+"**xlwings Studio and xlwings Server only.** Cache custom-function results in "
 "the add-in. Defaults to ``False``; cannot be combined with ``volatile=True`` "
 "or a streaming function."
 msgstr ""
@@ -92,12 +93,12 @@ msgstr ""
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
 #: xlwings.pro.udfs_officejs.xlfunc:15
 msgid ""
-"**xlwings Lite and xlwings Server only.** URL shown as additional help in "
+"**xlwings Studio and xlwings Server only.** URL shown as additional help in "
 "Excel."
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
-#: xlwings.pro.udfs_officejs.script:13 xlwings.pro.udfs_officejs.xlfunc:16
+#: xlwings.pro.udfs_officejs.script:15 xlwings.pro.udfs_officejs.xlfunc:16
 msgid ""
 "**xlwings Server only.** Roles required for a server-authenticated user."
 msgstr ""
@@ -128,7 +129,7 @@ msgid "Returns"
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
-#: xlwings.pro.udfs_officejs.script:21 xlwings.pro.udfs_officejs.xlfunc:21
+#: xlwings.pro.udfs_officejs.script:23 xlwings.pro.udfs_officejs.xlfunc:21
 msgid "The decorated function, or a decorator when called with options."
 msgstr ""
 
@@ -137,7 +138,7 @@ msgid "Return type"
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
-#: xlwings.pro.udfs_officejs.script:26 xlwings.pro.udfs_officejs.xlarg:20
+#: xlwings.pro.udfs_officejs.script:28 xlwings.pro.udfs_officejs.xlarg:20
 #: xlwings.pro.udfs_officejs.xlfunc:26 xlwings.pro.udfs_officejs.xlret:18
 msgid "Examples"
 msgstr "範例"
@@ -148,23 +149,30 @@ msgstr ""
 
 #: ../../../api/udf_decorators.md:3
 msgid ""
-"Use `@xw.script` or `@xw.script(...)`. In xlwings Lite and xlwings Server, "
+"Use `@xw.script` or `@xw.script(...)`. In xlwings Studio and xlwings Server, "
 "exactly one parameter must be annotated with {class}`Book <xlwings.Book>` or "
 "{class}`BookAsync <xlwings.BookAsync>` so the runtime can supply the "
 "workbook. Use that parameter instead of constructing `xw.Book()`. In xlwings "
-"Lite, `BookAsync` skips preloading cell values; define an `async def` script "
-"and read values with `await rng.get_value()`."
+"Studio, `BookAsync` skips preloading cell values; define an `async def` "
+"script and read values with `await rng.get_value()`."
 msgstr ""
 
 #: ../../../api/udf_decorators.md:5
 msgid ""
 "With classic xlwings, **Import Python UDFs** registers the script as a VBA "
 "`Sub` procedure. The injected workbook parameter described above applies to "
-"xlwings Lite and xlwings Server."
+"xlwings Studio and xlwings Server."
+msgstr ""
+
+#: ../../../api/udf_decorators.md:7
+msgid ""
+"In xlwings Studio and xlwings Server, the script's return value is kept, so "
+"the runtime can pass it on to the code that called the script. A script "
+"without `return` gives `None`."
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
-#: xlwings.pro.udfs_officejs.script:10
+#: xlwings.pro.udfs_officejs.script:12
 msgid ""
 "**All integrations.** Function to decorate when calling "
 "``script(my_function)`` directly. Leave it out when using ``@script`` or "
@@ -172,53 +180,53 @@ msgid ""
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
-#: xlwings.pro.udfs_officejs.script:12
-msgid ""
-"**xlwings Lite and xlwings Server only.** Display name of the script. "
-"Defaults to the Python function name."
-msgstr ""
-
-#: ../../../../xlwings/pro/udfs_officejs.py:docstring of
 #: xlwings.pro.udfs_officejs.script:14
 msgid ""
-"**xlwings Lite and xlwings Server only.** Sheet name or list of names whose "
-"content is loaded for the script."
-msgstr ""
-
-#: ../../../../xlwings/pro/udfs_officejs.py:docstring of
-#: xlwings.pro.udfs_officejs.script:15
-msgid ""
-"**xlwings Lite and xlwings Server only.** Sheet name or list of names whose "
-"content is excluded from loading."
+"**xlwings Studio and xlwings Server only.** Display name of the script. "
+"Defaults to the Python function name."
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
 #: xlwings.pro.udfs_officejs.script:16
 msgid ""
-"**xlwings Lite and xlwings Server only.** Sheet-button reference, for "
-"example ``\"[mybutton]Sheet1!A1\"``."
+"**xlwings Studio and xlwings Server only.** Sheet name or list of names "
+"whose content is loaded for the script."
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
 #: xlwings.pro.udfs_officejs.script:17
 msgid ""
-"**xlwings Lite and xlwings Server only.** Whether clicking the sheet button "
-"opens the task pane."
+"**xlwings Studio and xlwings Server only.** Sheet name or list of names "
+"whose content is excluded from loading."
+msgstr ""
+
+#: ../../../../xlwings/pro/udfs_officejs.py:docstring of
+#: xlwings.pro.udfs_officejs.script:18
+msgid ""
+"**xlwings Studio and xlwings Server only.** Sheet-button reference, for "
+"example ``\"[mybutton]Sheet1!A1\"``."
 msgstr ""
 
 #: ../../../../xlwings/pro/udfs_officejs.py:docstring of
 #: xlwings.pro.udfs_officejs.script:19
 msgid ""
+"**xlwings Studio and xlwings Server only.** Whether clicking the sheet "
+"button opens the task pane."
+msgstr ""
+
+#: ../../../../xlwings/pro/udfs_officejs.py:docstring of
+#: xlwings.pro.udfs_officejs.script:21
+msgid ""
 "**All integrations.** Further options depend on the integration. Classic "
 "xlwings supports ``category``, ``call_in_wizard``, ``volatile``, and "
-"``async_mode``, as described under :func:`func <xlwings.func>`; xlwings Lite "
-"and xlwings Server use them as additional script metadata. In xlwings Lite, "
-"the legacy ``lazy`` option is deprecated; annotate the workbook parameter "
-"with ``BookAsync`` instead."
+"``async_mode``, as described under :func:`func <xlwings.func>`; xlwings "
+"Studio and xlwings Server use them as additional script metadata. In xlwings "
+"Studio, the legacy ``lazy`` option is deprecated; annotate the workbook "
+"parameter with ``BookAsync`` instead."
 msgstr ""
 
 #: ../../../api/udf_decorators.md:1
-msgid "In xlwings Lite:"
+msgid "In xlwings Studio:"
 msgstr ""
 
 #: ../../../api/udf_decorators.md:1
@@ -303,6 +311,6 @@ msgid ""
 "**Classic xlwings only.** Set to ``\"table\"`` for legacy dynamic-array "
 "expansion on Excel versions without native dynamic arrays. This overwrites "
 "existing data and cannot take volatile formulas such as ``TODAY()`` as "
-"arguments. Excel versions with native dynamic arrays, xlwings Lite, and "
+"arguments. Excel versions with native dynamic arrays, xlwings Studio, and "
 "xlwings Server spill array results without this option."
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:33+0000\n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -34,7 +34,7 @@ msgstr ""
 
 #: ../../../api/conditional_formats.md:7
 msgid ""
-"In xlwings Lite, use `await sheet[\"A1:D10\"].get_conditional_formats()` "
+"In xlwings Studio, use `await sheet[\"A1:D10\"].get_conditional_formats()` "
 "instead of `sheet[\"A1:D10\"].conditional_formats`."
 msgstr ""
 

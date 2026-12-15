@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xlwings stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 17:33+0000\n"
+"POT-Creation-Date: 2026-12-15 04:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -30,7 +30,7 @@ msgstr ""
 #: ../../../api/table_rows.md:1
 msgid ""
 "Collection of data rows in a table. Row indexes are one-based; square-"
-"bracket lookup is zero-based. In xlwings Lite, `len(rows)` uses loaded "
+"bracket lookup is zero-based. In xlwings Studio, `len(rows)` uses loaded "
 "metadata; use `await rows.get_count()` for the current count."
 msgstr ""
 
@@ -44,9 +44,10 @@ msgstr ""
 
 #: ../../../api/table_rows.md:3
 msgid ""
-"`values` must contain exactly one value per table column. Omit it to let "
-"Excel create a blank row and fill calculated columns. Excel may shift cells "
-"below the table downward."
+"`values` must contain exactly one value per table column. Dates and "
+"datetimes are written as Excel dates. Omit `values` to let Excel create a "
+"blank row and fill calculated columns. Excel may shift cells below the table "
+"downward."
 msgstr ""
 
 #: ../../../api/table_rows.md:0
@@ -64,5 +65,6 @@ msgid "Returns the number of objects in the collection."
 msgstr ""
 
 #: ../../../api/table_rows.md:1
-msgid "Fetch the current row count. Use this method for xlwings Lite readback."
+msgid ""
+"Fetch the current row count. Use this method for xlwings Studio readback."
 msgstr ""
