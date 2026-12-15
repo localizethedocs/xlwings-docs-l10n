@@ -210,10 +210,6 @@ get_members_of_json_object(
 #   - Set VERSION_TYPE  to "tag"
 #   - Set TAG_PATTERN   to "^([0-9]+)\\.([0-9]+)\\.([0-9]+)$"
 #   - Set TAG_SUFFIX    to ""
-# - For "[MAJOR]":
-#   - Set VERSION_TYPE  to "tag"
-#   - Set TAG_PATTERN   to "^([MAJOR])\\.([0-9]+)\\.([0-9]+)$"
-#   - Set TAG_SUFFIX    to ""
 #]============================================================]
 
 if     (VERSION MATCHES "^(latest)$")
@@ -222,11 +218,6 @@ if     (VERSION MATCHES "^(latest)$")
 elseif (VERSION MATCHES "^(stable)$")
     set(VERSION_TYPE    "tag")
     set(TAG_PATTERN     "^([0-9]+)\\.([0-9]+)\\.([0-9]+)$")
-    set(TAG_SUFFIX      "")
-elseif (VERSION MATCHES "^([0-9]+)$")
-    set(MAJOR           "${CMAKE_MATCH_1}")
-    set(VERSION_TYPE    "tag")
-    set(TAG_PATTERN     "^(${MAJOR})\\.([0-9]+)\\.([0-9]+)$")
     set(TAG_SUFFIX      "")
 else()
     message(FATAL_ERROR "Invalid VERSION value. (${VERSION})")
