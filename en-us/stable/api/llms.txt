@@ -1,0 +1,65 @@
+# xlwings
+
+> Documentation for xlwings, a Python library to automate Excel, write user-defined functions, and build interactive Excel tools.
+
+Zoomer Analytics LLC
+
+## Pages in this subsection
+
+- [Top-level functions](top_level_functions.md): Loads the selected cell(s) of the active workbook into a pandas DataFrame. If you
+- [UDF decorators](udf_decorators.md): Each parameter states which integrations support it. All integrations means xlwings Studio, xlwings ...
+- [Event handlers](events.md): Event handlers are functions that run automatically when an event occurs, e.g., when the Python runt...
+- [Exceptions](exceptions.md): All exceptions that xlwings raises itself are subclasses of xw.XlwingsError.
+- [App](app.md): An app corresponds to an Excel instance and should normally be used as context
+- [Apps](apps.md): A collection of all app objects:
+- [AutoFilter](autofilter.md): An AutoFilter belonging to a range or table.
+- [Book](book.md): A book object is a member of the books collection:
+- [BookAsync](book_async.md): Type hint for the async API in xlwings Studio scripts.
+- [Books](books.md): A collection of all book objects:
+- [Border](border.md): A single side of a range’s borders, accessed via
+- [Borders](borders.md): The borders of a range, accessed via myrange.borders.
+- [Characters](characters.md): The characters object can be accessed as an attribute of the range or shape
+- [Chart](chart.md): The chart object is a member of the charts collection:
+- [ChartAxis](chart_axis.md): A chart axis, accessed through Chart.category_axis and Chart.value_axis for the primary axes, or Cha...
+- [ChartSeries](chart_series.md): A chart data series.
+- [ChartSeriesCollection](chart_series_collection.md): An ordered, integer-indexed collection of chart series.
+- [ChartLegend](chart_legend.md): The legend of a chart, accessed via mychart.legend:
+- [Charts](charts.md): A collection of all chart objects on the specified sheet:
+- [ConditionalFormat](conditional_format.md): Represents one conditional-format rule that applies to a range.
+- [ConditionalFormats](conditional_formats.md): An ordered collection of conditional-format rules for a range.
+- [Comment](comment.md): A modern threaded comment attached to one cell, distinct from a Note.
+- [Comments](comments.md): Threaded comments on a worksheet or in a workbook.
+- [CommentReply](comment_reply.md): Replies belong to a Comment. Use comment.add_reply(text) to add a reply, and await comment.get_repli...
+- [DataValidation](data_validation.md): Data validation for a range.
+- [Font](font.md): The font object can be accessed as an attribute of the range or shape object.
+- [Name](name.md): The name object is a member of the names collection:
+- [Names](names.md): A collection of defined name objects in the workbook.
+- [Note](note.md): See also Notes for worksheet and workbook note collections.
+- [Notes](notes.md): A collection of notes on one worksheet (sheet.notes) or across all worksheets in a workbook (book.no...
+- [PageSetup](page_setup.md): Represents a PageSetup object.
+- [Picture](picture.md): The picture object is a member of the pictures
+- [Pictures](pictures.md): A collection of all picture objects on the specified sheet:
+- [PivotField](pivot_field.md): A source field placed in the Rows, Columns or Filters area of a
+- [PivotFields](pivot_fields.md): The fields in one area of a pivot table, i.e. pt.rows, pt.columns
+- [PivotTable](pivot_table.md): The pivot table object is a member of the
+- [PivotTables](pivot_tables.md): A collection of all PivotTable
+- [PivotValueField](pivot_value_field.md): A field in the Values area of a pivot table, accessed via PivotValueFields:
+- [PivotValueFields](pivot_value_fields.md): The fields in the Values area of a pivot table, i.e. pt.values.
+- [Range](range.md): Returns a Range object that represents a cell or a range of cells.
+- [RangeColumns](range_columns.md): Represents the columns of a range. Do not construct this class directly, use
+- [RangeRows](range_rows.md): Represents the rows of a range. Do not construct this class directly, use
+- [Reports](reports.md): Use this class to provide images to either render_template().
+- [Shape](shape.md): The shape object is a member of the shapes collection:
+- [Shapes](shapes.md): A collection of all shape objects on the specified sheet:
+- [Sheet](sheet.md): A sheet object is a member of the sheets collection:
+- [Sheets](sheets.md): A collection of all sheet objects:
+- [Table](table.md): See TableRows for row insertion and deletion. See TableColumns for column insertion and deletion. Po...
+- [TableColumn](table_column.md): A column in an Excel table. Obtain it again after changing table structure.
+- [TableColumns](table_columns.md): Table columns. Collection lookup is zero-based; column indexes are one-based. For a newly created ta...
+- [Tables](tables.md): A collection of all table objects on the specified sheet:
+- [TableRow](table_row.md): A data row in an Excel table. Row objects refer to a position, so obtain them again after sorting or...
+- [TableRows](table_rows.md): The collection belongs to a Table. Use TableRow to delete an indexed row.
+
+## Optional
+
+- [Top-level llms.txt](../llms.txt): Complete documentation index.
